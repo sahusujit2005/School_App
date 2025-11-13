@@ -1,0 +1,196 @@
+.profile-settings {
+  background-color: var(--bg-color);
+  color: var(--text-color);
+  min-height: 100vh;
+  padding: 20px;
+}
+
+.settings-header {
+  margin-bottom: 30px;
+}
+
+.settings-header h1 {
+  color: var(--text-color);
+  margin: 0;
+}
+
+.settings-tabs {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 30px;
+  border-bottom: 1px solid var(--border-color);
+  padding-bottom: 10px;
+}
+
+.tab-button {
+  padding: 10px 20px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 1rem;
+  font-weight: 500;
+  color: var(--text-color);
+  border-radius: 5px;
+  transition: all 0.3s;
+}
+
+.tab-button:hover {
+  background: rgba(30, 60, 114, 0.1);
+}
+
+.tab-button.active {
+  background: #1e3c72;
+  color: white;
+}
+
+.settings-content {
+  max-width: 800px;
+}
+
+.profile-form .form-group {
+  margin-bottom: 20px;
+}
+
+.profile-form .form-group label {
+  display: block;
+  margin-bottom: 5px;
+  color: var(--text-color);
+  font-weight: 500;
+}
+
+.profile-form .form-control {
+  width: 100%;
+  padding: 12px 15px;
+  border: 1px solid var(--border-color);
+  border-radius: 5px;
+  font-size: 1rem;
+  background: var(--card-bg);
+  color: var(--text-color);
+  box-sizing: border-box;
+}
+
+.profile-form .form-control:focus {
+  outline: none;
+  border-color: #4a90e2;
+}
+
+.save-button, .primary-button, .secondary-button, .toggle-button {
+  padding: 12px 20px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 1rem;
+  font-weight: 500;
+  transition: all 0.3s;
+}
+
+.save-button, .primary-button {
+  background: linear-gradient(135deg, #1e3c72, #2a5298);
+  color: white;
+}
+
+.save-button:hover, .primary-button:hover {
+  background: linear-gradient(135deg, #2a5298, #1e3c72);
+  transform: translateY(-2px);
+}
+
+.secondary-button {
+  background: var(--card-bg);
+  color: var(--text-color);
+  border: 1px solid var(--border-color);
+}
+
+.secondary-button:hover {
+  background: rgba(30, 60, 114, 0.1);
+  transform: translateY(-2px);
+}
+
+.toggle-button {
+  background: #f0f0f0;
+  color: #333;
+}
+
+.toggle-button:hover {
+  background: #e0e0e0;
+  transform: translateY(-2px);
+}
+
+.security-settings, .backup-settings {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.security-option, .backup-option {
+  padding: 20px;
+  background: var(--card-bg);
+  border-radius: 10px;
+  border: 1px solid var(--border-color);
+}
+
+.security-option h3, .backup-option h3 {
+  margin-top: 0;
+  color: var(--text-color);
+}
+
+.security-option p, .backup-option p {
+  color: #666;
+  margin-bottom: 15px;
+}
+
+.modal-form .form-group {
+  margin-bottom: 20px;
+}
+
+.modal-form .form-group label {
+  display: block;
+  margin-bottom: 5px;
+  color: var(--text-color);
+  font-weight: 500;
+}
+
+.modal-form .form-control {
+  width: 100%;
+  padding: 12px 15px;
+  border: 1px solid var(--border-color);
+  border-radius: 5px;
+  font-size: 1rem;
+  background: var(--card-bg);
+  color: var(--text-color);
+  box-sizing: border-box;
+}
+
+.modal-form .form-control:focus {
+  outline: none;
+  border-color: #4a90e2;
+}
+
+.modal-actions {
+  display: flex;
+  gap: 10px;
+  justify-content: flex-end;
+  margin-top: 20px;
+}
+
+.backup-modal p {
+  margin-bottom: 20px;
+}
+
+.backup-progress {
+  margin-bottom: 20px;
+}
+
+.progress-bar {
+  width: 100%;
+  height: 10px;
+  background: #f0f0f0;
+  border-radius: 5px;
+  overflow: hidden;
+}
+
+.progress-fill {
+  width: 60%;
+  height: 100%;
+  background: linear-gradient(135deg, #1e3c72, #2a5298);
+  border-radius: 5px;
+}

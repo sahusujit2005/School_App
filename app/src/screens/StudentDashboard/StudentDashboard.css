@@ -1,0 +1,467 @@
+.student-dashboard {
+  background-color: var(--bg-color);
+  color: var(--text-color);
+  min-height: 100vh;
+}
+
+.dashboard-layout {
+  display: flex;
+}
+
+.dashboard-content {
+  flex: 1;
+  margin-left: 250px;
+  padding: 30px 40px;
+  margin-top: 80px;
+}
+
+.section {
+  margin-bottom: 30px;
+}
+
+.section h2 {
+  margin-bottom: 20px;
+  color: var(--text-color);
+}
+
+.subjects-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+  margin-bottom: 30px;
+}
+
+.subject-card {
+  background: var(--card-bg);
+  border-radius: 10px;
+  padding: 20px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+  border: 1px solid var(--border-color);
+}
+
+.subject-card h3 {
+  margin: 0 0 10px 0;
+  color: var(--text-color);
+}
+
+.subject-code {
+  color: #666;
+  font-size: 0.9rem;
+  margin: 5px 0;
+}
+
+.teacher {
+  color: #666;
+  margin: 5px 0;
+}
+
+.credits {
+  color: #666;
+  margin: 5px 0;
+}
+
+.subject-actions {
+  display: flex;
+  gap: 10px;
+  margin-top: 15px;
+}
+
+.btn-primary, .btn-secondary {
+  padding: 8px 15px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 0.9rem;
+}
+
+.btn-primary {
+  background: #1e3c72;
+  color: white;
+}
+
+.btn-secondary {
+  background: var(--card-bg);
+  color: var(--text-color);
+  border: 1px solid var(--border-color);
+}
+
+.attendance-list {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.attendance-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px;
+  background: var(--card-bg);
+  border-radius: 10px;
+  border: 1px solid var(--border-color);
+}
+
+.subject-info h4 {
+  margin: 0 0 5px 0;
+  color: var(--text-color);
+}
+
+.subject-info p {
+  margin: 0;
+  color: #666;
+  font-size: 0.9rem;
+}
+
+.attendance-progress {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.progress-bar {
+  width: 100px;
+  height: 10px;
+  background: #f0f0f0;
+  border-radius: 5px;
+  overflow: hidden;
+}
+
+.progress-fill {
+  height: 100%;
+  background: #1e3c72;
+  border-radius: 5px;
+}
+
+.percentage {
+  font-weight: bold;
+  min-width: 40px;
+  text-align: right;
+}
+
+.percentage.good {
+  color: #27ae60;
+}
+
+.percentage.warning {
+  color: #f39c12;
+}
+
+.percentage.danger {
+  color: #e74c3c;
+}
+
+.homework-list {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.homework-item {
+  background: var(--card-bg);
+  border-radius: 10px;
+  padding: 20px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+  border: 1px solid var(--border-color);
+}
+
+.homework-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 10px;
+}
+
+.homework-header h3 {
+  margin: 0;
+  color: var(--text-color);
+}
+
+.homework-meta {
+  display: flex;
+  gap: 10px;
+}
+
+.priority-badge, .status-badge {
+  padding: 3px 8px;
+  border-radius: 20px;
+  font-size: 0.8rem;
+  font-weight: 500;
+}
+
+.priority-badge.priority-high {
+  background: #ffebee;
+  color: #c62828;
+}
+
+.priority-badge.priority-medium {
+  background: #fff8e1;
+  color: #f57f17;
+}
+
+.priority-badge.priority-low {
+  background: #e8f5e9;
+  color: #2e7d32;
+}
+
+.status-badge.status-pending {
+  background: #fff8e1;
+  color: #f57f17;
+}
+
+.status-badge.status-completed {
+  background: #e8f5e9;
+  color: #2e7d32;
+}
+
+.subject {
+  color: #1e3c72;
+  font-weight: 500;
+  margin: 5px 0;
+}
+
+.description {
+  color: #666;
+  margin: 10px 0;
+}
+
+.homework-dates {
+  display: flex;
+  gap: 20px;
+  margin: 10px 0;
+}
+
+.homework-dates p {
+  margin: 0;
+  color: #666;
+  font-size: 0.9rem;
+}
+
+.homework-actions {
+  display: flex;
+  gap: 10px;
+  margin-top: 15px;
+}
+
+.exams-list, .results-list {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.exam-item, .result-item {
+  background: var(--card-bg);
+  border-radius: 10px;
+  padding: 20px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+  border: 1px solid var(--border-color);
+}
+
+.exam-header, .result-header {
+  margin-bottom: 15px;
+}
+
+.exam-header h3, .result-header h3 {
+  margin: 0 0 5px 0;
+  color: var(--text-color);
+}
+
+.exam-details p, .result-details p {
+  margin: 5px 0;
+  color: #666;
+}
+
+.exam-actions {
+  display: flex;
+  gap: 10px;
+  margin-top: 15px;
+}
+
+.grade {
+  padding: 3px 8px;
+  border-radius: 5px;
+  font-weight: bold;
+}
+
+.grade.A\+ {
+  background: #e8f5e9;
+  color: #2e7d32;
+}
+
+.grade.A {
+  background: #c8e6c9;
+  color: #388e3c;
+}
+
+.grade.B\+ {
+  background: #fff8e1;
+  color: #f57f17;
+}
+
+.grade.B {
+  background: #ffecb3;
+  color: #ff8f00;
+}
+
+.timetable-controls {
+  margin-bottom: 20px;
+}
+
+.day-selector {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.day-button {
+  padding: 10px 15px;
+  background: var(--card-bg);
+  border: 1px solid var(--border-color);
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 0.9rem;
+  color: var(--text-color);
+}
+
+.day-button.active {
+  background: #1e3c72;
+  color: white;
+  border-color: #1e3c72;
+}
+
+.timetable h3 {
+  margin-bottom: 15px;
+  color: var(--text-color);
+}
+
+.timetable-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.period-item {
+  display: flex;
+  gap: 20px;
+  padding: 15px;
+  background: var(--card-bg);
+  border-radius: 10px;
+  border: 1px solid var(--border-color);
+}
+
+.period-item.break {
+  background: #fff8e1;
+}
+
+.period-time {
+  font-weight: bold;
+  color: #1e3c72;
+  min-width: 120px;
+}
+
+.period-details h4 {
+  margin: 0 0 5px 0;
+  color: var(--text-color);
+}
+
+.period-details p {
+  margin: 3px 0;
+  color: #666;
+  font-size: 0.9rem;
+}
+
+/* Student Fees Styles */
+.student-fees {
+  padding: 20px;
+}
+
+.fee-details {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.fee-row {
+  display: flex;
+  justify-content: space-between;
+  padding: 10px 0;
+  border-bottom: 1px solid var(--border-color);
+}
+
+.fee-row.pending {
+  font-weight: bold;
+  color: #e74c3c;
+}
+
+.payment-section {
+  margin-top: 20px;
+  text-align: center;
+}
+
+.primary-button {
+  padding: 12px 24px;
+  background: linear-gradient(135deg, #1e3c72, #2a5298);
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 1rem;
+  font-weight: 500;
+  transition: all 0.3s;
+}
+
+.primary-button:hover {
+  background: linear-gradient(135deg, #2a5298, #1e3c72);
+  transform: translateY(-2px);
+}
+
+/* Responsive styles */
+@media (max-width: 768px) {
+  .dashboard-content {
+    margin-left: 70px;
+    padding: 20px;
+  }
+  
+  .subjects-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .attendance-item {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+  }
+  
+  .homework-header {
+    flex-direction: column;
+    gap: 10px;
+  }
+  
+  .homework-dates {
+    flex-direction: column;
+    gap: 5px;
+  }
+  
+  .period-item {
+    flex-direction: column;
+    gap: 10px;
+  }
+  
+  .period-time {
+    min-width: auto;
+  }
+}
+
+@media (max-width: 480px) {
+  .dashboard-content {
+    margin-left: 70px;
+    padding: 10px;
+  }
+  
+  .subject-card, .attendance-item, .homework-item, .exam-item, .result-item, .period-item {
+    padding: 15px;
+  }
+  
+  .day-selector {
+    flex-direction: column;
+  }
+}

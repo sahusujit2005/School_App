@@ -1,0 +1,197 @@
+.fees-management {
+  background-color: var(--bg-color);
+  color: var(--text-color);
+  min-height: 100vh;
+  padding: 20px;
+}
+
+.management-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 30px;
+}
+
+.management-header h1 {
+  color: var(--text-color);
+  margin: 0;
+}
+
+.primary-button {
+  padding: 12px 20px;
+  background: linear-gradient(135deg, #1e3c72, #2a5298);
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 1rem;
+  font-weight: 500;
+  transition: all 0.3s;
+}
+
+.primary-button:hover {
+  background: linear-gradient(135deg, #2a5298, #1e3c72);
+  transform: translateY(-2px);
+}
+
+.fees-content {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+.fees-section .card-title {
+  margin-bottom: 20px;
+}
+
+.table-container {
+  overflow-x: auto;
+}
+
+.fees-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: var(--card-bg);
+  color: var(--text-color);
+}
+
+.fees-table th,
+.fees-table td {
+  padding: 15px;
+  text-align: left;
+  border-bottom: 1px solid var(--border-color);
+}
+
+.fees-table th {
+  background: rgba(30, 60, 114, 0.1);
+  font-weight: 600;
+  color: var(--text-color);
+}
+
+.fees-table tr:hover {
+  background: rgba(30, 60, 114, 0.05);
+}
+
+.pending-amount {
+  color: #e74c3c;
+  font-weight: bold;
+}
+
+.action-button {
+  padding: 8px 12px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 0.9rem;
+  font-weight: 500;
+  margin-right: 5px;
+  transition: all 0.3s;
+}
+
+.action-button.edit {
+  background: #f0f0f0;
+  color: #333;
+}
+
+.action-button.edit:hover {
+  background: #e0e0e0;
+}
+
+.action-button.delete {
+  background: #ffebee;
+  color: #c62828;
+}
+
+.action-button.delete:hover {
+  background: #ffcdd2;
+}
+
+.action-button.view {
+  background: #e3f2fd;
+  color: #1976d2;
+}
+
+.action-button.view:hover {
+  background: #bbdefb;
+}
+
+.action-button.pay {
+  background: #e8f5e9;
+  color: #2e7d32;
+}
+
+.action-button.pay:hover {
+  background: #c8e6c9;
+}
+
+.modal-form .form-group {
+  margin-bottom: 20px;
+}
+
+.modal-form .form-group label {
+  display: block;
+  margin-bottom: 5px;
+  color: var(--text-color);
+  font-weight: 500;
+}
+
+.modal-form .form-control {
+  width: 100%;
+  padding: 12px 15px;
+  border: 1px solid var(--border-color);
+  border-radius: 5px;
+  font-size: 1rem;
+  background: var(--card-bg);
+  color: var(--text-color);
+  box-sizing: border-box;
+}
+
+.modal-form .form-control:focus {
+  outline: none;
+  border-color: #4a90e2;
+}
+
+.modal-actions {
+  display: flex;
+  gap: 10px;
+  justify-content: flex-end;
+  margin-top: 20px;
+}
+
+.receipt-preview {
+  text-align: center;
+}
+
+.receipt-header h2 {
+  margin: 0 0 10px 0;
+  color: var(--text-color);
+}
+
+.receipt-header p {
+  margin: 0;
+  font-size: 1.2rem;
+  color: #666;
+}
+
+.receipt-details {
+  text-align: left;
+  margin: 30px 0;
+}
+
+.receipt-details p {
+  margin: 10px 0;
+  font-size: 1.1rem;
+}
+
+/* Responsive styles */
+@media (max-width: 768px) {
+  .management-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 15px;
+  }
+  
+  .management-header button {
+    align-self: flex-end;
+  }
+}
